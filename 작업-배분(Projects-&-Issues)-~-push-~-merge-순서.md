@@ -25,4 +25,4 @@
 6. 코드 리뷰 → PR 승인 → PR 올린 담당자가 develop 브랜치에 Merge
     - 1/31(금)까지는 리뷰어 2명 → 이후 1명
 
-**Commit Rules 까먹었다면 👉🏻 [[여기](https://github.com/Sprint-11-5team/WHYNE/wiki)](https://github.com/Sprint-11-5team/WHYNE/wiki)**
+**Commit Rules 까먹었다면 👉🏻 [[여기](https://github.com/Sprint-11-5-GlobalNomad/GlobalNomad/wiki)](https://github.com/Sprint-11-5-GlobalNomad/GlobalNomad/wiki)**
