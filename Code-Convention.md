@@ -12,9 +12,8 @@
     - 외부에서 사용하지 않는 컴포넌트는 export x
 3. **함수명 작성:**
     - 동사 + 명사 형태(e.g, `getResult`)
-4. **Husky(feat.Prettier & ESLint)**:
+4. **Prettier & ESLint**:
     - 코드 스타일을 자동화하기 위해 `Prettier`와 `ESLint` 설정 적용
-    - [[(git hook을 활용한) Husky로 commit, push 전 Prettier, ESLint 검사](https://velog.io/@jiynn_12/%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A1%9C-%ED%98%91%EC%97%85%ED%95%98%EA%B8%B0-husky)](https://velog.io/@jiynn_12/%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A1%9C-%ED%98%91%EC%97%85%ED%95%98%EA%B8%B0-husky)
 5. **폴더 및 파일 구조**
     
     ```jsx
@@ -39,5 +38,3 @@
     ├── next.config.js        # Next.js 설정 파일
     └── tsconfig.json         # TypeScript 설정 파일
     ```
-    
-    https://www.codeit.kr/topics/fe-sprint10-mission/lessons/8612
