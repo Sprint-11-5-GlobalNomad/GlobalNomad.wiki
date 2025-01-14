@@ -1,5 +1,3 @@
-## Code Convention
-
 1. **Naming Convention (이름 규칙)**:
     - 변수, 함수, 컴포넌트: `camelCase` (e.g., `productList`, `getUserData`)
         - [[띄어쓰기 x & 첫 단어 첫 글자 소문자 & 첫 단어 이후의 첫 글자 대문자](https://developer.mozilla.org/ko/docs/Glossary/Camel_case)](https://developer.mozilla.org/ko/docs/Glossary/Camel_case)
